@@ -165,7 +165,7 @@ Everything above is proved. Everything in this section is not.
 2. Push it to larger circuit classes by finding faster SAT algorithms for them. Each such algorithm buys a new lower bound.
 3. Check every step in a proof assistant such as Lean, since past claimed proofs failed on subtle gaps.
 
-**Recent news to watch.** In October 2026 OpenAI and Anthropic each claimed to have refuted the Exponential Time Hypothesis using AI systems (The Star). ETH says 3-SAT needs time 2^(εn) for some ε > 0. Refuting it would not prove P = NP, since subexponential is still far from polynomial. But it weakens the evidence for Conjecture A, and a faster SAT algorithm is exactly the input step 1 of the program needs. As of this writing, coverage describes these as claims without saying whether they have been independently verified.
+**Recent news to watch.** In October 2026 OpenAI and Anthropic each claimed to have refuted the Exponential Time Hypothesis using AI systems (The Star). ETH says 3-SAT needs time 2^(εn) for some ε > 0. Refuting it would not prove P = NP, since subexponential is still far from polynomial. But it weakens the evidence for Conjecture A, and a faster SAT algorithm is exactly the input step 1 of the program needs. As of December 22, 2026, both proofs have passed machine checks in Lean, but those checks do not by themselves confirm that the formal statements match the papers. An open review led by Russell Impagliazzo, Ramamohan Paturi and Ryan Williams had published no verdict as of mid-November, and I have found none since. Quanta Magazine (Dec 21, 2026) treats the refutation as established, without describing how it was verified.
 
 ## Sources
 
@@ -175,3 +175,5 @@ Everything above is proved. Everything in this section is not.
 - Razborov, Rudich, "Natural proofs", STOC (1994)
 - Williams, "Non-uniform ACC circuit lower bounds", CCC (2011)
 - How AI just blew up a key tenet of computer science, The Star, Nov 9, 2026
+- Two AI Labs Say They Broke a 27-Year-Old Computer Science Hypothesis, mean.ceo, updated Nov 15, 2026
+- Klarreich, "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", Quanta Magazine, Dec 21, 2026
